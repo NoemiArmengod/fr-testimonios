@@ -1,0 +1,177 @@
+.fr-testimonios-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px 20px;
+    justify-content: space-between;
+}
+
+/* ===== BOX ===== */
+
+.fr-testimonio {
+    position: relative;
+}
+
+@media (min-width: 850px) {
+    .fr-testimonio {
+        width: 47%;
+    }
+}
+
+.fr-testimonio__top {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: -60px;
+    left: 25px;
+}
+
+/* Imagen circular */
+.fr-testimonio__media {
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.fr-testimonio__thumb {
+    width: 120px;
+    height: 120px !important;
+    display: block;
+    object-fit: cover;
+}
+
+.fr-testimonio__head {
+    margin-bottom: 0;
+}
+
+h3.fr-testimonio__title {
+    margin: 0 0 4px;
+    font-family: "The Seasons", serif;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 1.2;
+    color: #000;
+}
+
+.fr-testimonio__fecha {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #3a513d;
+}
+
+.fr-testimonio__content {
+    font-family: "Work Sans", sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+    background-color: #FCF7F0;
+    padding: 140px 25px 25px;
+    border-radius: 10px;
+}
+
+.fr-testimonio__firma {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #3a513d;
+}
+
+
+@media (min-width: 480px) {
+    .fr-testimonios-list {
+        gap: 100px 20px;
+    }
+
+    .fr-testimonio__top {
+        align-items: flex-end;
+        flex-direction: row;
+        top: -20px;
+        gap: 20px;
+    }
+
+    .fr-testimonio__thumb {
+        width: 160px;
+        height: 160px !important;
+    }
+
+    .fr-testimonio__top {
+        top: -60px;
+    }
+
+    .fr-testimonio__head {
+        margin-bottom: 20px;
+    }
+
+    .fr-testimonio__content {
+        padding: 110px 25px 25px;
+    }
+}
+
+
+/* ===== Carrusel (Swiper) ===== */
+.fr-testimonios-carousel {
+    position: relative;
+    overflow: hidden;
+    padding: 0 20px !important;
+}
+
+
+.fr-testimonios-carousel .swiper-wrapper {
+    align-items: stretch;
+}
+
+.fr-testimonios-carousel .swiper-slide {
+    height: auto;
+    display: flex;
+    align-items: stretch;
+}
+
+.fr-testimonios-carousel .fr-testimonio {
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 70px;
+}
+
+.fr-testimonios-carousel .fr-testimonio__top {
+    top: 0;
+}
+
+@media (min-width: 850px) {
+    .fr-testimonios-carousel .fr-testimonio {
+        max-width: 640px;
+    }
+}
+
+.fr-testimonios-carousel .swiper-button-prev,
+.fr-testimonios-carousel .swiper-button-next {
+    color: #3a513d;
+    width: 40px;
+    height: 40px;
+    top: 55%;
+    transform: translateY(-55%);
+}
+
+.fr-testimonios-carousel .swiper-button-prev {
+    left: -12px;
+}
+
+.fr-testimonios-carousel .swiper-button-next {
+    right: -12px;
+}
+
+@media (min-width: 640px) {
+    .fr-testimonios-carousel .swiper-button-prev {
+        left: -15px;
+    }
+
+    .fr-testimonios-carousel .swiper-button-next {
+        right: -15px;
+    }
+}
+
+.fr-testimonios-carousel .swiper-button-prev:after,
+.fr-testimonios-carousel .swiper-button-next:after {
+    font-size: 20px;
+}
